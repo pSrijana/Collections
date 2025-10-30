@@ -6,7 +6,6 @@ import java.util.TreeMap;
 
 public class TreeMapExample {
     public static void main(String[] args) {
-
         //declare
         Map<Integer,String> m1 = new TreeMap<>();
 
